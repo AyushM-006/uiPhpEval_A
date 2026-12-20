@@ -102,7 +102,7 @@ if (isset($_GET['id'])) {
 
     </header>
     <main>
-        <h2 class="text-center mt-5">Add plant</h2>
+        <h2 class="text-center mt-5">Update plant</h2>
         <div
             class="container col-6 mt-5 p-4 rounded bordered shadow">
             <form action="" method="POST">
