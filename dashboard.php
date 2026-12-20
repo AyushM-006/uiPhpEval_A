@@ -188,8 +188,8 @@ $result = $conn->query("select * from plants");
             class="container">
             <div
                 class="table-responsive">
-                <table border="2" cellpadding="40"
-                    class="table table-primary">
+                <table border="2"
+                    class="table table-primary dashboard-table">
                     <thead class="thead">
                         <tr>
                             <th scope="col">ID</th>
