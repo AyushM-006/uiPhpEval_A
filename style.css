@@ -1,3 +1,63 @@
-.thead{
-    background-color: linear-gradient(120deg,pink,cyan,bisque);
+.dashboard-table thead th {
+    background-color: #7fb3d5;
+    background-image: linear-gradient(120deg, #f9a8d4, #67e8f9, #fde68a, #f9a8d4);
+    background-size: 300% 300%;
+    box-shadow: none;
+    color: #1f2937;
+    font-weight: 600;
+    white-space: nowrap;
+    vertical-align: middle;
+    animation: headerGradient 12s ease infinite;
+    transition: transform 0.3s ease;
+}
+
+@keyframes headerGradient {
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.dashboard-table thead th:hover {
+    transform: skewY(-2deg);
+}
+
+.dashboard-table tbody tr {
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+.dashboard-table tbody tr:hover {
+    transform: scale(1.015) translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+    filter: brightness(1.04);
+    z-index: 1;
+}
+
+.dashboard-table .btn {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dashboard-table .btn:hover,
+.dashboard-table .btn:focus-visible {
+    transform: rotate(-3deg) scale(1.08);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.dashboard-table th,
+.dashboard-table td {
+    padding: 0.9rem 1rem;
+    vertical-align: middle;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dashboard-table thead th {
+        animation: none;
+    }
+
+    .dashboard-table thead th:hover,
+    .dashboard-table tbody tr:hover,
+    .dashboard-table .btn:hover,
+    .dashboard-table .btn:focus-visible {
+        transform: none;
+    }
 }
